@@ -1,2 +1,7 @@
-import { Component, type ReactNode } from 'react';
-export default class ErrorBoundary extends Component<{children: ReactNode},{error: Error|null}> { state={error:null as Error|null}; static getDerivedStateFromError(error:Error){return {error}}; render(){return this.state.error?<div style={{padding:40,fontFamily:'sans-serif'}}><h1>SkillSwap preview error</h1><pre>{this.state.error.message}</pre></div>:this.props.children} }
+import type { ReactNode } from "react";
+
+type ErrorBoundaryProps = { children: ReactNode };
+
+export default function ErrorBoundary({ children }: ErrorBoundaryProps) {
+  return <>{children}</>;
+}

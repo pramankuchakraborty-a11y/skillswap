@@ -2,6 +2,8 @@
 
 SkillSwap is a static React/Vite website with client-side localStorage persistence. It uses Wouter for relative routes and a shared SkillSwap context for members, offers, bookings, balances, and activity. The permanent site intentionally keeps the demo self-contained: no accounts, server synchronization, or payment processing are implied.
 
+The home hero also includes a lazy-loaded Three.js cinematic layer. It renders translucent coral and peach TubeGeometry ribbons, glass spheres, and a small credit coin behind the existing editorial composition. The scene uses capped pixel ratio, reduced object count on compact screens, IntersectionObserver pausing, reduced-motion support, smooth pointer parallax on fine pointers, and gentle scroll response. It is decorative only and never owns content or navigation.
+
 ## Design
 
 - **Design movement:** Warm editorial product design — a contemporary learning journal meeting a humane marketplace.

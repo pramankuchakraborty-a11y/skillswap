@@ -11,6 +11,7 @@ const categoryIcon = {
 };
 
 interface SkillCardProps {
+  key?: string;
   offer: SkillOffer;
   currentMemberId: string;
   onBook?: (offer: SkillOffer) => void;

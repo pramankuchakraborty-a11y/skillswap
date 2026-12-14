@@ -1,10 +1,12 @@
 import { motion, useReducedMotion, type Variants } from "framer-motion";
-import type { PointerEvent as ReactPointerEvent } from "react";
+import { lazy, Suspense, type PointerEvent as ReactPointerEvent } from "react";
 import { ArrowDown, ArrowRight, ArrowUpRight, CalendarClock, Check, Coins, GraduationCap, HandCoins, HeartHandshake, Star, Sparkles, WalletCards } from "lucide-react";
 import { Link } from "wouter";
 import SkillCard from "@/components/SkillCard";
 import ScrollReveal from "@/components/ScrollReveal";
 import { useSkillSwap } from "@/components/SkillSwapProvider";
+
+const CinematicScene = lazy(() => import("@/components/CinematicScene"));
 
 const steps = [
   { n: "01", title: "Discover", text: "Find generous people who can teach what you’re excited to learn.", icon: Sparkles },
@@ -44,6 +46,7 @@ export default function Home() {
   return (
     <main>
       <section className="hero-section">
+        <Suspense fallback={null}><CinematicScene /></Suspense>
         <div className="hero-grid-mark" aria-hidden="true" />
         <div className="hero-content-wrap">
           <motion.div className="hero-copy" variants={heroStagger} initial={reduceMotion ? false : "hidden"} animate="visible">

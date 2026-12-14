@@ -10,3 +10,4 @@
 - Local browser persistence for demo state.
 - Routes: `/`, `/explore`, `/wallet`, `/sessions`, `/mentor-desk`.
 - Permanent hosting uses a static Vite build; no backend or database is required for this demo.
+- Preserve the existing interface while adding a real-time cinematic 3D hero background: warm translucent ribbons, glass spheres, ambient lighting, pointer parallax, scroll response, responsive quality reduction, and reduced-motion support.

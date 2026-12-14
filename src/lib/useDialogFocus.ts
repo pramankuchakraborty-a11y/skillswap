@@ -9,7 +9,7 @@ export function useDialogFocus() {
     const dialog = dialogRef.current;
     if (!dialog) return;
     const previous = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-    const getFocusable = () => Array.from(dialog.querySelectorAll<HTMLElement>(FOCUSABLE)).filter((element) => element.offsetParent !== null);
+    const getFocusable = () => (Array.from(dialog.querySelectorAll(FOCUSABLE)) as HTMLElement[]).filter((element) => element.offsetParent !== null);
     const focusable = getFocusable();
     (focusable[0] ?? dialog).focus({ preventScroll: true });
 
