@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, CalendarDays, Check, Clock3, Coins, Search, Sparkles, Star, X } from "lucide-react";
 import { Link } from "wouter";
@@ -8,6 +8,8 @@ import ScrollReveal from "@/components/ScrollReveal";
 import { useSkillSwap } from "@/components/SkillSwapProvider";
 import { displayDate, type SkillCategory, type SkillOffer } from "@/lib/skillswap";
 import { useDialogFocus } from "@/lib/useDialogFocus";
+
+const ExploreCinematicScene = lazy(() => import("@/components/ExploreCinematicScene"));
 
 const categories: Array<"All skills" | SkillCategory> = ["All skills", "Programming", "Design", "Video & media", "Languages", "Marketing"];
 
@@ -38,6 +40,7 @@ export default function Explore() {
 
   return (
     <main className="explore-page">
+      <Suspense fallback={null}><ExploreCinematicScene /></Suspense>
       <div className="explore-intro section-cream">
         <div className="explore-intro-inner">
           <ScrollReveal className="explore-heading-copy"><div className="eyebrow"><span className="eyebrow-dot" /> YOUR NEXT SKILL IS OUT THERE</div><h1>Curiosity looks<br />good on <em>you.</em></h1><p>Find a generous human, choose a time, and learn something you’ll use.</p></ScrollReveal>
