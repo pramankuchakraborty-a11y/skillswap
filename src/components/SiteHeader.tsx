@@ -5,14 +5,20 @@ import { useSkillSwap } from "@/components/SkillSwapProvider";
 
 function Brand() {
   return (
-    <Link href="/" className="brand-lockup" aria-label="SkillSwap home">
-      <svg className="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
-        <path d="M29.7 11.8A13.7 13.7 0 0 0 8.1 21" fill="none" stroke="currentColor" strokeWidth="5.5" strokeLinecap="round" />
-        <path d="m28.1 5.9 3.3 6.7-7.4 1.1M12.3 30.3A13.7 13.7 0 0 0 33.9 21" fill="none" stroke="currentColor" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="m13.9 36.1-3.3-6.7 7.4-1.1" fill="none" stroke="currentColor" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-      </svg>
-      <span>Skill<span>Swap</span></span>
-    </Link>
+    <div className="brand-area">
+      <Link href="/" className="brand-lockup" aria-label="SkillSwap home">
+        <svg className="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
+          <path d="M29.7 11.8A13.7 13.7 0 0 0 8.1 21" fill="none" stroke="currentColor" strokeWidth="5.5" strokeLinecap="round" />
+          <path d="m28.1 5.9 3.3 6.7-7.4 1.1M12.3 30.3A13.7 13.7 0 0 0 33.9 21" fill="none" stroke="currentColor" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="m13.9 36.1-3.3-6.7 7.4-1.1" fill="none" stroke="currentColor" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+        <span>Skill<span>Swap</span></span>
+      </Link>
+      <span className="brand-identity" aria-label="roll-2601010062, name-pramanku">
+        <span>roll-2601010062</span>
+        <span>name-pramanku</span>
+      </span>
+    </div>
   );
 }
 
