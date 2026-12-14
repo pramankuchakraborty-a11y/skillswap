@@ -1,13 +1,6 @@
 import { useEffect, useRef } from "react";
 import * as THREE from "three";
 
-type SceneRefs = {
-  canvas: HTMLCanvasElement;
-  frame: number;
-  observer?: IntersectionObserver;
-  cleanup: () => void;
-};
-
 function createRibbon(points: THREE.Vector3[], color: number, radius: number, opacity: number) {
   const curve = new THREE.CatmullRomCurve3(points, false, "catmullrom", 0.68);
   const geometry = new THREE.TubeGeometry(curve, 96, radius, 16, false);
